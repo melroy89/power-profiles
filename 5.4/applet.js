@@ -59,7 +59,6 @@ PowerProfilesApplet.prototype = {
     this.setAllowedLayout(Applet.AllowedLayout.BOTH);
 
     this.metadata = metadata;
-    this._tooltipTitle = `${metadata.name} v${metadata.version}`;
     this._profilesProxy = null;
     this._proxySignals = [];
     this._pending = false;
@@ -139,7 +138,7 @@ PowerProfilesApplet.prototype = {
       this.set_applet_label("");
       const status = this._connecting ? _("Connecting to the power profiles service…") :
         _("Power profiles are unavailable");
-      this.set_applet_tooltip(`${this._tooltipTitle}\n${status}`);
+      this.set_applet_tooltip(status);
       this.menu.addMenuItem(new PopupMenu.PopupMenuItem(status, { reactive: false }));
       return;
     }
@@ -147,7 +146,7 @@ PowerProfilesApplet.prototype = {
     const profileLabel = POWER_PROFILES[this.ActiveProfile];
     this.set_applet_icon_path(this._profileIcon(this.ActiveProfile));
     this.set_applet_label(this.showProfileLabel ? profileLabel : "");
-    this.set_applet_tooltip(`${this._tooltipTitle}\n${_("Current Profile:")} ${profileLabel}`);
+    this.set_applet_tooltip(profileLabel);
 
     if (this._switchFailed) {
       this.menu.addMenuItem(new PopupMenu.PopupIconMenuItem(_("Could not change the power profile"),
