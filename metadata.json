@@ -1,7 +1,7 @@
 {
     "description": "An applet to modify the current system power profile as determined by power-profiles-daemon",
-    "uuid": "power-profiles@rcalixte",
-    "name": "Power Profiles",
-    "version": "1.2",
+    "uuid": "power-profiles@melroy",
+    "name": "Power Profiles (@melroy)",
+    "version": "1.3",
     "max-instances": -1
 }

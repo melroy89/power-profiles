@@ -1,5 +1,5 @@
-POWER PROFILES
-==============
+POWER PROFILES (@melroy)
+=======================
 
 An applet to modify the current system power profile as determined by
 `power-profiles-daemon` (accessible via the command-line as `powerprofilesctl`
@@ -76,7 +76,7 @@ UPSTREAM
 
 Power Profiles (`power-profiles@rcalixte`) was created by Rick Calixte and is
 distributed through Cinnamon Spices. This repository contains the applet
-files from the Cinnamon Spices fork.
+files for the independent `power-profiles@melroy` fork.
 
 [Original applet source](https://github.com/linuxmint/cinnamon-spices-applets/tree/master/power-profiles%40rcalixte) ·
 [Cinnamon Spices listing](https://cinnamon-spices.linuxmint.com/applets/view/369)
